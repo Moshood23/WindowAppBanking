@@ -1,0 +1,14 @@
+C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\bin\Debug\net8.0-windows\WinFormsAppBanking.exe
+C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\bin\Debug\net8.0-windows\WinFormsAppBanking.deps.json
+C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\bin\Debug\net8.0-windows\WinFormsAppBanking.runtimeconfig.json
+C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\bin\Debug\net8.0-windows\WinFormsAppBanking.dll
+C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\bin\Debug\net8.0-windows\WinFormsAppBanking.pdb
+C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\obj\Debug\net8.0-windows\WinFormsAppBanking.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\obj\Debug\net8.0-windows\WinFormsAppBanking.AssemblyInfoInputs.cache
+C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\obj\Debug\net8.0-windows\WinFormsAppBanking.AssemblyInfo.cs
+C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\obj\Debug\net8.0-windows\WinFormsAppBanking.csproj.CoreCompileInputs.cache
+C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\obj\Debug\net8.0-windows\WinFormsAppBanking.dll
+C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\obj\Debug\net8.0-windows\refint\WinFormsAppBanking.dll
+C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\obj\Debug\net8.0-windows\WinFormsAppBanking.pdb
+C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\obj\Debug\net8.0-windows\WinFormsAppBanking.genruntimeconfig.cache
+C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\obj\Debug\net8.0-windows\ref\WinFormsAppBanking.dll
