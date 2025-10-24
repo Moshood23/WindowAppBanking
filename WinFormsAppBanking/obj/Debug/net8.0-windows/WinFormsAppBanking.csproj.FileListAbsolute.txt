@@ -12,3 +12,12 @@ C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\obj\Debug\net8
 C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\obj\Debug\net8.0-windows\WinFormsAppBanking.pdb
 C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\obj\Debug\net8.0-windows\WinFormsAppBanking.genruntimeconfig.cache
 C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\obj\Debug\net8.0-windows\ref\WinFormsAppBanking.dll
+C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\obj\Debug\net8.0-windows\WinFormsAppBanking.csproj.GenerateResource.cache
+C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\obj\Debug\net8.0-windows\WinFormsAppBanking.sourcelink.json
+C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\obj\Debug\net8.0-windows\DashboardForm.resources
+C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\obj\Debug\net8.0-windows\DepositForm.resources
+C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\obj\Debug\net8.0-windows\LoginForm.resources
+C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\obj\Debug\net8.0-windows\SignupForm.resources
+C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\obj\Debug\net8.0-windows\TransferForm.resources
+C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\obj\Debug\net8.0-windows\WelcomeForm.resources
+C:\Users\aolan\source\repos\WinFormsAppBanking\WinFormsAppBanking\obj\Debug\net8.0-windows\WithdrawForm.resources

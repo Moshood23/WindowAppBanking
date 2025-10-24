@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WinFormsAppBanking")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7b83957f3f13df1e94ad9e86ebd57727d1b374d8")]
 [assembly: System.Reflection.AssemblyProductAttribute("WinFormsAppBanking")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WinFormsAppBanking")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
