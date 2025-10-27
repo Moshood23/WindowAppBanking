@@ -3,12 +3,96 @@
   "WorkspaceRootPath": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|c:\\users\\aolan\\source\\repos\\winformsappbanking\\winformsappbanking\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|c:\\users\\aolan\\source\\repos\\winformsappbanking\\winformsappbanking\\bankstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\bankstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|c:\\users\\aolan\\source\\repos\\winformsappbanking\\winformsappbanking\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|c:\\users\\aolan\\source\\repos\\winformsappbanking\\winformsappbanking\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|c:\\users\\aolan\\source\\repos\\winformsappbanking\\winformsappbanking\\withdrawaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\withdrawaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|c:\\users\\aolan\\source\\repos\\winformsappbanking\\winformsappbanking\\welcomeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\welcomeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|c:\\users\\aolan\\source\\repos\\winformsappbanking\\winformsappbanking\\viewaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\viewaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|c:\\users\\aolan\\source\\repos\\winformsappbanking\\winformsappbanking\\transferform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\transferform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|c:\\users\\aolan\\source\\repos\\winformsappbanking\\winformsappbanking\\signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|c:\\users\\aolan\\source\\repos\\winformsappbanking\\winformsappbanking\\savingsaccount,cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\savingsaccount,cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|c:\\users\\aolan\\source\\repos\\winformsappbanking\\winformsappbanking\\prompt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\prompt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|c:\\users\\aolan\\source\\repos\\winformsappbanking\\winformsappbanking\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|c:\\users\\aolan\\source\\repos\\winformsappbanking\\winformsappbanking\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|c:\\users\\aolan\\source\\repos\\winformsappbanking\\winformsappbanking\\depositform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\depositform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|c:\\users\\aolan\\source\\repos\\winformsappbanking\\winformsappbanking\\datastorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\datastorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|c:\\users\\aolan\\source\\repos\\winformsappbanking\\winformsappbanking\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|c:\\users\\aolan\\source\\repos\\winformsappbanking\\winformsappbanking\\currentaccounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\currentaccounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|c:\\users\\aolan\\source\\repos\\winformsappbanking\\winformsappbanking\\bank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\bank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|c:\\users\\aolan\\source\\repos\\winformsappbanking\\winformsappbanking\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|c:\\users\\aolan\\source\\repos\\winformsappbanking\\winformsappbanking\\accountcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\accountcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\winformsappbanking\\welcomeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\welcomeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\winformsappbanking\\withdrawaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\withdrawaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\winformsappbanking\\signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\winformsappbanking\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\winformsappbanking\\depositform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3371EBCF-6824-4E65-A45A-4219B13BEB22}|WinFormsAppBanking\\WinFormsAppBanking.csproj|solutionrelative:winformsappbanking\\depositform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +102,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 13,
+          "SelectedChildIndex": 18,
           "Children": [
             {
               "$type": "Bookmark",
@@ -74,28 +158,280 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\Form1.cs",
-              "RelativeDocumentMoniker": "WinFormsAppBanking\\Form1.cs",
-              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\Form1.cs",
-              "RelativeToolTip": "WinFormsAppBanking\\Form1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA6AAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "WithdrawAForm.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\WithdrawAForm.cs",
+              "RelativeDocumentMoniker": "WinFormsAppBanking\\WithdrawAForm.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\WithdrawAForm.cs",
+              "RelativeToolTip": "WinFormsAppBanking\\WithdrawAForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAAAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T08:23:05.761Z",
+              "WhenOpened": "2025-10-23T14:53:22Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\Form1.cs",
-              "RelativeDocumentMoniker": "WinFormsAppBanking\\Form1.cs",
-              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\Form1.cs [Design]",
-              "RelativeToolTip": "WinFormsAppBanking\\Form1.cs [Design]",
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\Account.cs",
+              "RelativeDocumentMoniker": "WinFormsAppBanking\\Account.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\Account.cs",
+              "RelativeToolTip": "WinFormsAppBanking\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBUAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T08:21:01.38Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-10-23T14:45:39.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SavingsAccount,cs.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\SavingsAccount,cs.cs",
+              "RelativeDocumentMoniker": "WinFormsAppBanking\\SavingsAccount,cs.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\SavingsAccount,cs.cs",
+              "RelativeToolTip": "WinFormsAppBanking\\SavingsAccount,cs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:51:45.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Prompt.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\Prompt.cs",
+              "RelativeDocumentMoniker": "WinFormsAppBanking\\Prompt.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\Prompt.cs",
+              "RelativeToolTip": "WinFormsAppBanking\\Prompt.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwAAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:51:06.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\Program.cs",
+              "RelativeDocumentMoniker": "WinFormsAppBanking\\Program.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\Program.cs",
+              "RelativeToolTip": "WinFormsAppBanking\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T19:30:20.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BankStore.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\BankStore.cs",
+              "RelativeDocumentMoniker": "WinFormsAppBanking\\BankStore.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\BankStore.cs",
+              "RelativeToolTip": "WinFormsAppBanking\\BankStore.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAADgv04AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:46:26.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WelcomeForm.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\WelcomeForm.cs",
+              "RelativeDocumentMoniker": "WinFormsAppBanking\\WelcomeForm.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\WelcomeForm.cs",
+              "RelativeToolTip": "WinFormsAppBanking\\WelcomeForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:52:59.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ViewAccount.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\ViewAccount.cs",
+              "RelativeDocumentMoniker": "WinFormsAppBanking\\ViewAccount.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\ViewAccount.cs",
+              "RelativeToolTip": "WinFormsAppBanking\\ViewAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:08:39.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TransferForm.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\TransferForm.cs",
+              "RelativeDocumentMoniker": "WinFormsAppBanking\\TransferForm.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\TransferForm.cs",
+              "RelativeToolTip": "WinFormsAppBanking\\TransferForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:52:39.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SignupForm.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\SignupForm.cs",
+              "RelativeDocumentMoniker": "WinFormsAppBanking\\SignupForm.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\SignupForm.cs",
+              "RelativeToolTip": "WinFormsAppBanking\\SignupForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wBQAAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:52:18.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\LoginForm.cs",
+              "RelativeDocumentMoniker": "WinFormsAppBanking\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\LoginForm.cs",
+              "RelativeToolTip": "WinFormsAppBanking\\LoginForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:50:47.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DepositForm.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\DepositForm.cs",
+              "RelativeDocumentMoniker": "WinFormsAppBanking\\DepositForm.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\DepositForm.cs",
+              "RelativeToolTip": "WinFormsAppBanking\\DepositForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:48:04.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DataStorage.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\DataStorage.cs",
+              "RelativeDocumentMoniker": "WinFormsAppBanking\\DataStorage.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\DataStorage.cs",
+              "RelativeToolTip": "WinFormsAppBanking\\DataStorage.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAArwD8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:26:28.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DashboardForm.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\DashboardForm.cs",
+              "RelativeDocumentMoniker": "WinFormsAppBanking\\DashboardForm.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\DashboardForm.cs",
+              "RelativeToolTip": "WinFormsAppBanking\\DashboardForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:47:43.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CurrentAccounts.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\CurrentAccounts.cs",
+              "RelativeDocumentMoniker": "WinFormsAppBanking\\CurrentAccounts.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\CurrentAccounts.cs",
+              "RelativeToolTip": "WinFormsAppBanking\\CurrentAccounts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:47:01.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Bank.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\Bank.cs",
+              "RelativeDocumentMoniker": "WinFormsAppBanking\\Bank.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\Bank.cs",
+              "RelativeToolTip": "WinFormsAppBanking\\Bank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T11:43:38.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AccountDto.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\AccountDto.cs",
+              "RelativeDocumentMoniker": "WinFormsAppBanking\\AccountDto.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\AccountDto.cs",
+              "RelativeToolTip": "WinFormsAppBanking\\AccountDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:46:00.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AccountCreate.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\AccountCreate.cs",
+              "RelativeDocumentMoniker": "WinFormsAppBanking\\AccountCreate.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\AccountCreate.cs",
+              "RelativeToolTip": "WinFormsAppBanking\\AccountCreate.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAnwBwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:10:44.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "WelcomeForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\WelcomeForm.cs",
+              "RelativeDocumentMoniker": "WinFormsAppBanking\\WelcomeForm.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\WelcomeForm.cs [Design]",
+              "RelativeToolTip": "WinFormsAppBanking\\WelcomeForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:41:58.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "WithdrawAForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\WithdrawAForm.cs",
+              "RelativeDocumentMoniker": "WinFormsAppBanking\\WithdrawAForm.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\WithdrawAForm.cs [Design]",
+              "RelativeToolTip": "WinFormsAppBanking\\WithdrawAForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:41:41.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SignupForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\SignupForm.cs",
+              "RelativeDocumentMoniker": "WinFormsAppBanking\\SignupForm.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\SignupForm.cs [Design]",
+              "RelativeToolTip": "WinFormsAppBanking\\SignupForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:05:53.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\LoginForm.cs",
+              "RelativeDocumentMoniker": "WinFormsAppBanking\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\LoginForm.cs [Design]",
+              "RelativeToolTip": "WinFormsAppBanking\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:05:42.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DepositForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\DepositForm.cs",
+              "RelativeDocumentMoniker": "WinFormsAppBanking\\DepositForm.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\WinFormsAppBanking\\WinFormsAppBanking\\DepositForm.cs [Design]",
+              "RelativeToolTip": "WinFormsAppBanking\\DepositForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:04:12.507Z"
             }
           ]
         }
